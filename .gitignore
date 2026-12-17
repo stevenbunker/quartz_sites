@@ -9,3 +9,5 @@ replit.nix
 quartz/cli/tui/dist/
 .turbo/
 private/
+*.bkup
+.wrangler/
