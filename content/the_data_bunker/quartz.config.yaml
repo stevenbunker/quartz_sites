@@ -1,0 +1,39 @@
+extends: ../quartz.obsidian.config.yaml
+configuration:
+  pageTitle: The Data Bunker
+  pageTitleSuffix: "Information Security | Data Analysis | Technology"
+  enableSPA: true
+  enablePopovers: true
+  analytics:
+    provider: plausible
+  locale: en-US
+  baseUrl: www.thedatabunker.com
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+layout:
+  groups:
+    toolbar:
+      priority: 35
+      direction: row
+      gap: 0.5rem
+  byPageType:
+    "404":
+      positions:
+        beforeBody: []
+        left: []
+        right: []
+    content: {}
+    folder:
+      exclude:
+        - reader-mode
+      positions:
+        right: []
+    tag:
+      exclude:
+        - reader-mode
+      positions:
+        right: []
+    canvas: {}
+    bases: {}

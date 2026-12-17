@@ -1,0 +1,13 @@
+extends: ../quartz.obsidian.config.yaml
+configuration:
+  pageTitle: Adventures in Saltmarsh
+  pageTitleSuffix: "A Bearcats story"
+  enableSPA: true
+  enablePopovers: true
+  analytics:
+    provider: plausible
+  baseUrl: bearcats.previouslyondnd.com
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
