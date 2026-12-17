@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: www.thedatabunker.com
+  baseUrl: bearcats.previouslyondnd.com
   ignorePatterns:
     - private
     - templates
