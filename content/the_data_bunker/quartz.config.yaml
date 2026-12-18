@@ -1,7 +1,9 @@
+#yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+
 extends: ../quartz.obsidian.config.yaml
 configuration:
   pageTitle: The Data Bunker
-  pageTitleSuffix: "Information Security | Data Analysis | Technology"
+  pageTitleSuffix: Information Security | Data Analysis | Technology
   enableSPA: true
   enablePopovers: true
   analytics:
@@ -12,6 +14,12 @@ configuration:
     - private
     - templates
     - .obsidian
+plugins:
+  - source: "@quartz-themes/core"
+    enabled: true
+    options:
+      theme: AnuPpuccin
+      mode: both
 layout:
   groups:
     toolbar:
