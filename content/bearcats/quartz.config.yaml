@@ -1,4 +1,4 @@
-extends: ../quartz.obsidian.config.yaml
+extends: ../quartz.config.yaml
 configuration:
   pageTitle: Adventures in Saltmarsh
   pageTitleSuffix: "A Bearcats story"

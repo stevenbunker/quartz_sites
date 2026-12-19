@@ -1,6 +1,6 @@
 #yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 
-extends: ../quartz.obsidian.config.yaml
+extends: ../quartz.config.yaml
 configuration:
   pageTitle: The Data Bunker
   pageTitleSuffix: Information Security | Data Analysis | Technology
@@ -19,7 +19,24 @@ plugins:
     enabled: true
     options:
       theme: AnuPpuccin
-      mode: both
+      styleSettings:
+        anuppuccin-theme-settings@@anuppuccin-theme-light: ctp-rosepine-light
+        # anuppuccin-theme-settings@@anuppuccin-theme-dark: ctp-mocha
+  - source: "@quartz-community/note-properties"
+    enabled: true
+    options:
+      includeAll: false
+      includedProperties:
+        - description
+        - tags
+        - aliases
+      excludedProperties: []
+      hidePropertiesView: true
+    order: 5
+    layout:
+      position: beforeBody
+      priority: 15
+      display: all
 layout:
   groups:
     toolbar:
