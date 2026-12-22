@@ -19,6 +19,7 @@ plugins:
     enabled: true
     options:
       theme: AnuPpuccin
+      mode: light
       styleSettings:
         anuppuccin-theme-settings@@anuppuccin-theme-light: ctp-rosepine-light
         # anuppuccin-theme-settings@@anuppuccin-theme-dark: ctp-mocha
@@ -37,6 +38,16 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        GitHub: https://github.com/stevenbunker
+        LinkedIn: https://www.linkedin.com/in/steven-bunker/
+      message: '<img src="/static/logo_and_name.png" alt="Logo" style="max-height: 80px;" />'
+    layout:
+      position: footer
+      priority: 50
 layout:
   groups:
     toolbar:

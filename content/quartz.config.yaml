@@ -161,7 +161,7 @@ plugins:
       position: left
       priority: 10
   - source: "@quartz-community/darkmode"
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 30
@@ -189,12 +189,7 @@ plugins:
   - source: "@quartz-community/footer"
     enabled: false
     options:
-      links:
-        GitHub: https://github.com/jackyzha0/quartz
-        Discord Community: https://discord.gg/cRFFHYye7t
-    layout:
-      position: footer
-      priority: 50
+      links: {}
   - source: "@quartz-community/recent-notes"
     enabled: false
   - source: "@quartz-community/spacer"
