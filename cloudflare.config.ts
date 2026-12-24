@@ -8,7 +8,7 @@ export default {
       "enabled": true
     },
     "assets": {
-      "notFoundHandling": "single-page-application"
+      "notFoundHandling": "404-page"
     }
   }
 } satisfies CloudflareConfig;
